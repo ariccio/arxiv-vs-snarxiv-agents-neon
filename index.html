@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>arXiv vs snarXiv: Agents Edition</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand">
+        <span class="arxiv-badge">arXiv</span>
+        <span class="vs-sep">vs</span>
+        <span class="snarxiv-badge">snarXiv</span>
+        <span class="edition-tag">Agents Edition</span>
+      </div>
+      <div class="header-controls">
+        <div class="mode-switch" role="group" aria-label="Game mode">
+          <button id="mode-10" class="mode-btn active" type="button">10 Rounds</button>
+          <button id="mode-endless" class="mode-btn" type="button">Endless</button>
+        </div>
+        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">
+          <span id="theme-icon">☾</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="scoreboard" aria-live="polite">
+      <div class="stat">
+        <span class="stat-label" id="round-label">Round</span>
+        <span class="stat-value" id="round-val">1 / 10</span>
+      </div>
+      <div class="stat">
+        <span class="stat-label">Score</span>
+        <span class="stat-value" id="score-val">0</span>
+      </div>
+      <div class="stat">
+        <span class="stat-label">Streak</span>
+        <span class="stat-value" id="streak-val">0</span>
+      </div>
+      <div class="stat">
+        <span class="stat-label">Best Streak</span>
+        <span class="stat-value" id="best-streak-val">0</span>
+      </div>
+    </section>
+
+    <section id="loading-panel" class="notice-panel">
+      Loading real arXiv corpus and snarXiv fakes…
+    </section>
+
+    <section id="error-panel" class="notice-panel error-panel hidden" role="alert"></section>
+
+    <section id="game-area" class="hidden">
+      <p class="prompt-instruction">
+        One of these LLM / agentic-AI papers is real on <strong>arXiv</strong>. The other is fake. Click the real one — or press <kbd>←</kbd> / <kbd>→</kbd>.
+      </p>
+
+      <div class="cards-grid">
+        <button id="card-0" class="paper-card" type="button" data-index="0">
+          <span class="card-key"><kbd>←</kbd> Left</span>
+          <span class="card-title" id="title-0"></span>
+          <span class="card-tag hidden" id="tag-0"></span>
+        </button>
+
+        <button id="card-1" class="paper-card" type="button" data-index="1">
+          <span class="card-key">Right <kbd>→</kbd></span>
+          <span class="card-title" id="title-1"></span>
+          <span class="card-tag hidden" id="tag-1"></span>
+        </button>
+      </div>
+
+      <div id="reveal-panel" class="reveal-panel hidden" aria-live="polite">
+        <div class="reveal-header">
+          <span id="reveal-verdict" class="verdict-pill"></span>
+          <span id="reveal-fake-source" class="fake-source-note"></span>
+        </div>
+        <div class="paper-meta">
+          <div class="meta-title" id="meta-title"></div>
+          <div class="meta-details">
+            <span id="meta-authors"></span> · <span id="meta-year"></span> ·
+            <a id="meta-link" href="#" target="_blank" rel="noopener noreferrer">View on arXiv ↗</a>
+          </div>
+        </div>
+        <div class="reveal-actions">
+          <button id="next-btn" class="primary-btn" type="button">Next Round <kbd>Enter</kbd></button>
+        </div>
+      </div>
+    </section>
+
+    <section id="summary-panel" class="summary-panel hidden" aria-live="polite">
+      <h2>10-Round Run Complete</h2>
+      <p class="summary-score" id="summary-score-text"></p>
+      <p class="summary-sub" id="summary-sub-text"></p>
+      <div class="summary-actions">
+        <button id="share-btn" class="primary-btn" type="button">Share Result</button>
+        <button id="play-again-btn" class="secondary-btn" type="button">Play Again</button>
+      </div>
+      <p id="share-feedback" class="share-feedback hidden"></p>
+    </section>
+
+    <hr class="divider" />
+
+    <section class="about-section">
+      <h2>About</h2>
+      <p>
+        Inspired by David Simmons-Duffin's <a href="http://snarxiv.org" target="_blank" rel="noopener noreferrer">snarXiv</a>
+        and <a href="http://snarxiv.org/vs-arxiv/" target="_blank" rel="noopener noreferrer">arXiv vs snarXiv</a>,
+        this edition pits real 2023–2026 LLM and agentic-AI papers pulled from the live arXiv API against fake titles
+        alternating between a context-free grammar (<code>js/grammar.js</code>) and hand-crafted decoys (<code>data/fakes.json</code>).
+      </p>
+      <p class="corpus-footnote" id="corpus-footnote"></p>
+    </section>
+  </main>
+
+  <script src="js/grammar.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,2161 @@
+[
+  {
+    "id": "2608.05571",
+    "title": "Align-RAG: Alignment Is All You Need for TSFM In-Context Learning",
+    "authors": [
+      "Mohammad Asadi",
+      "Soheil Hor",
+      "Bardiya Akhbari"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2608.05571"
+  },
+  {
+    "id": "2606.13662",
+    "title": "EurekAgent: Agent Environment Engineering is All You Need For Autonomous Scientific Discovery",
+    "authors": [
+      "Amy Xin",
+      "Jiening Siow",
+      "Junjie Wang"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2606.13662"
+  },
+  {
+    "id": "2509.21553",
+    "title": "AutoClimDS: Climate Data Science Agentic AI -- A Knowledge Graph is All You Need",
+    "authors": [
+      "Ahmed Jaber",
+      "Wangshu Zhu",
+      "Ayon Roy"
+    ],
+    "year": 2025,
+    "url": "https://arxiv.org/abs/2509.21553"
+  },
+  {
+    "id": "2612.03381",
+    "title": "ReproBoundary: How Reliably Can Coding Agents Reproduce AI Research Papers?",
+    "authors": [
+      "Suping Sun",
+      "Yelin Chen",
+      "Fanjin Zhang"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.03381"
+  },
+  {
+    "id": "2612.01133",
+    "title": "AUTOEMBED: Can Coding Agents Train Text Embedding Models?",
+    "authors": [
+      "Adnan El Assadi",
+      "Isaac Chung",
+      "Deep Shah"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.01133"
+  },
+  {
+    "id": "2611.27116",
+    "title": "CoEvoBench: Can LLMs Drive Recursive Co-Evolution of Agentic Systems?",
+    "authors": [
+      "Chuan Xiao",
+      "Baojie Wang",
+      "Haizhao Fan"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2611.27116"
+  },
+  {
+    "id": "2611.05759",
+    "title": "PAYWORTHY: Can LLMs Predict Which Freelance Jobs an AI Agent Will Complete?",
+    "authors": [
+      "Mohammad Reza Rezaei",
+      "Dingxian Wang",
+      "Brett Levert"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2611.05759"
+  },
+  {
+    "id": "2610.26961",
+    "title": "Do LLMs Really Lack Difference Awareness? Uncovering Heuristic Substitution in Group-Differentiating Fairness",
+    "authors": [
+      "Jingshen Zhang",
+      "Bo Wang",
+      "Yanlin Fu"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2610.26961"
+  },
+  {
+    "id": "2607.23678",
+    "title": "Focus Is All You Need: Adaptive Goal-aware Attention Orchestration for Multi-Agent Graph Systems",
+    "authors": [
+      "Mingzhou Fan",
+      "Siyuan Xu",
+      "Mingxuan Yuan"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2607.23678"
+  },
+  {
+    "id": "2612.02296",
+    "title": "SwayBench: A Two-Way Benchmark for Sycophancy Across Multi-Turn Conversations",
+    "authors": [
+      "Tanish Taneja",
+      "Ritvik Rastogi",
+      "Anshuman Mishra"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.02296"
+  },
+  {
+    "id": "2510.14973",
+    "title": "Attention Is All You Need for KV Cache in Diffusion LLMs",
+    "authors": [
+      "Quan Nguyen-Tri",
+      "Mukul Ranjan",
+      "Zhiqiang Shen"
+    ],
+    "year": 2025,
+    "url": "https://arxiv.org/abs/2510.14973"
+  },
+  {
+    "id": "2506.16035",
+    "title": "Vision-Guided Chunking Is All You Need: Enhancing RAG with Multimodal Document Understanding",
+    "authors": [
+      "Vishesh Tripathi",
+      "Tanmay Odapally",
+      "Indraneel Das"
+    ],
+    "year": 2025,
+    "url": "https://arxiv.org/abs/2506.16035"
+  },
+  {
+    "id": "2503.01880",
+    "title": "BEYONDWORDS is All You Need: Agentic Generative AI based Social Media Themes Extractor",
+    "authors": [
+      "Mohammed-Khalil Ghali",
+      "Abdelrahman Farrag",
+      "Sarah Lam"
+    ],
+    "year": 2025,
+    "url": "https://arxiv.org/abs/2503.01880"
+  },
+  {
+    "id": "2612.04148",
+    "title": "CrossIRT: From Fragmented Agent Leaderboards to Transferable Process Signals",
+    "authors": [
+      "Beiduo Chen",
+      "Muxi Chen",
+      "Chenchen Zhao"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.04148"
+  },
+  {
+    "id": "2612.04093",
+    "title": "Bench-DoReMi: Can LLMs Repair Domain Models with Missing Information?",
+    "authors": [
+      "Lang Gao",
+      "Shangxuan Chen",
+      "Jinghui Zhang"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.04093"
+  },
+  {
+    "id": "2612.03867",
+    "title": "EGAL: Evidence-Grounded Multi-Agent Adversarial Learning at Inference Time for Research Ideation",
+    "authors": [
+      "Riasad Alvi",
+      "Md. Ahashan Habib",
+      "Md. Faiyaz Abdullah Sayeedi"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.03867"
+  },
+  {
+    "id": "2612.03780",
+    "title": "DISSENT: Breaking False Consensus in Multi-Agent Debate via Evidence-Grounded Adaptive Control",
+    "authors": [
+      "Chuyi Kong",
+      "Wenya Xie",
+      "Yiming Wu"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.03780"
+  },
+  {
+    "id": "2612.03735",
+    "title": "PhiLiveBench: Benchmarking LLMs in Agentic Frameworks for Earth Observation",
+    "authors": [
+      "Riccardo D'Ercole",
+      "Kaushik Pillalamarri",
+      "Eva Gmelich Meijling"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.03735"
+  },
+  {
+    "id": "2612.03700",
+    "title": "Secure-Miner: Improving Secure Code Generation for LLMs by Mining Secure Coding Practices",
+    "authors": [
+      "Junjie Li",
+      "Jinqiu Yang"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.03700"
+  },
+  {
+    "id": "2612.03651",
+    "title": "AutoCache: Agentic Search for LLM Prefix Cache Compression",
+    "authors": [
+      "Chi-Chih Chang",
+      "Chien-Yu Lin",
+      "Yahya Emara"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.03651"
+  },
+  {
+    "id": "2612.03623",
+    "title": "Web-to-Table: A Comparison of RAG Pipelines for Web-based Table Completion",
+    "authors": [
+      "Thu-Huong Vu",
+      "Christian Bizer"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.03623"
+  },
+  {
+    "id": "2612.03576",
+    "title": "Far, Not Just Long: What Limits Long-Context Speculative Decoding",
+    "authors": [
+      "Xiaolin Lin",
+      "Kai-Chiang Wu",
+      "Freddy Gabbay"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.03576"
+  },
+  {
+    "id": "2612.03456",
+    "title": "SoK: Trust Boundaries Between Agent Commerce Protocols and Crypto Wallets",
+    "authors": [
+      "Shengwei You",
+      "Aditya Joshi",
+      "Andrey Kuehlkamp"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.03456"
+  },
+  {
+    "id": "2612.03355",
+    "title": "LatentCommBench: Benchmarking and Diagnosing Latent Communication in Multi-Agent LLM Systems",
+    "authors": [
+      "Yicheng Tao",
+      "Yitian Wang",
+      "Haotian Liu"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.03355"
+  },
+  {
+    "id": "2612.03341",
+    "title": "MATSIM-AGENTS: A Scalable Agentic AI Framework for Atomistic Materials Investigation",
+    "authors": [
+      "Massimiliano Lupo Pasini",
+      "Zekun Chen",
+      "Anubhav Jain"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.03341"
+  },
+  {
+    "id": "2612.03336",
+    "title": "ProgramGen: Scalable Environment Construction for Long-Horizon Coding Agents",
+    "authors": [
+      "Conghao Xiong",
+      "Chaofan Tao",
+      "Jierun Chen"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.03336"
+  },
+  {
+    "id": "2612.03298",
+    "title": "ReMAS: Cross-Scenario Reusable Workflow Design for Multi-Agent Systems",
+    "authors": [
+      "Cheikh Ahmed",
+      "Mahdi Mostajabdaveh",
+      "Amirhossein Abaskohi"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.03298"
+  },
+  {
+    "id": "2612.03253",
+    "title": "WeaveLayer: A General-Purpose Inference Framework Designed to Be Built by Coding Agents",
+    "authors": [
+      "Weiliang Liu"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.03253"
+  },
+  {
+    "id": "2612.03051",
+    "title": "CONMAN: Steering LLM Agent Actions via Contrastive World Model Manipulation",
+    "authors": [
+      "Haoyu He",
+      "Fengqing Jiang",
+      "Radha Poovendran"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.03051"
+  },
+  {
+    "id": "2612.02985",
+    "title": "LinearSpec: Drafting from the Target's Memory for Long-Context Speculative Decoding in Hybrid Vision-Language Models",
+    "authors": [
+      "Haiyu Wang",
+      "Sai Qian Zhang",
+      "Steven Li"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.02985"
+  },
+  {
+    "id": "2612.02952",
+    "title": "ReSOAR: Towards Responsive and Self-organizing Agentic Robot Systems",
+    "authors": [
+      "Jan Stiefel",
+      "Arthur Alleaume",
+      "Jonathan Allen"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.02952"
+  },
+  {
+    "id": "2612.02878",
+    "title": "Loop2Scenic: A Self-Refining Agentic Framework with Closed-Loop Visual Feedback for Multimodal Safety-Critical Driving Scenario Generation",
+    "authors": [
+      "Yuan Gao",
+      "Chen Li",
+      "Lim Yung Loon"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.02878"
+  },
+  {
+    "id": "2612.02442",
+    "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+    "authors": [
+      "Zezi Zeng",
+      "Yuke Zhao",
+      "Muzhao Tian"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.02442"
+  },
+  {
+    "id": "2612.02354",
+    "title": "AutoCon: A Multi-Agent System for Autonomous Clinical Model Post-Training",
+    "authors": [
+      "Akshat Choube",
+      "Mohsen Sharifi Renani",
+      "Meysam Ghaffari"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.02354"
+  },
+  {
+    "id": "2612.02283",
+    "title": "Anchor: Amortized KV-Cache Compaction for Procedural Skills",
+    "authors": [
+      "Weixing Wang",
+      "Kexin Wang",
+      "Benjamin Bergner"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.02283"
+  },
+  {
+    "id": "2612.02036",
+    "title": "SealKV: Accurate Low-Bit KV Compression for Faster LLM Inference",
+    "authors": [
+      "Lijie Yang",
+      "Tri Dao",
+      "Ravi Netravali"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.02036"
+  },
+  {
+    "id": "2612.01990",
+    "title": "RIVET: Router-Informed, Verifier-Guided Expert Tailoring for MoE Self-Speculative Decoding",
+    "authors": [
+      "Yunhao Wang",
+      "Hongyu Zhao",
+      "Zhenjia Mo"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.01990"
+  },
+  {
+    "id": "2612.01873",
+    "title": "HouseBench: Would You Live in a Generated Floor Plan?",
+    "authors": [
+      "Yuxin Yang",
+      "Sizhong Qin",
+      "Wenjun Zhuang"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.01873"
+  },
+  {
+    "id": "2612.01824",
+    "title": "ReleaseSynth: Scaling Data from Software Evolution for Long-Horizon Coding Agents",
+    "authors": [
+      "Man Ho Lam",
+      "Chaozheng Wang",
+      "Zongjie Li"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.01824"
+  },
+  {
+    "id": "2612.01782",
+    "title": "AlignKV: Exact Evidence Recovery via Future-Use Distillation and Block-Aligned KV Selection",
+    "authors": [
+      "Shanchen Pang",
+      "Junyi Li",
+      "Chenhao Zhang"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.01782"
+  },
+  {
+    "id": "2612.01084",
+    "title": "VeriPower: A Spiral Approach to Agentic Chip Design and Verification",
+    "authors": [
+      "Haocheng Ma",
+      "Guanyuan Chen",
+      "Yier Jin"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.01084"
+  },
+  {
+    "id": "2611.41314",
+    "title": "RIFT: How Faithfully Can Agents Reconstruct Interactive Worlds?",
+    "authors": [
+      "Junhao Wu",
+      "Haoyun Yang",
+      "Yixiao Huo"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2611.41314"
+  },
+  {
+    "id": "2611.41298",
+    "title": "AVCodeEdit: Benchmarking Coding Agents on Audio-Video Editing",
+    "authors": [
+      "Zhenghan Chen",
+      "Zekai Shao",
+      "Leting Cheng"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2611.41298"
+  },
+  {
+    "id": "2611.40983",
+    "title": "BECOS: Consolidating Session Evidence for Coding Teams",
+    "authors": [
+      "Nikhil Kumar Jha",
+      "Amitoj Cheema"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2611.40983"
+  },
+  {
+    "id": "2611.40707",
+    "title": "OPAL: Optimizing Proofs at Library Scale via Metric-Driven Coding Agents",
+    "authors": [
+      "Chengwu Liu",
+      "Zijin Feng",
+      "Ye Yuan"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2611.40707"
+  },
+  {
+    "id": "2611.40640",
+    "title": "BTAE: Bottom-Up Traceable Agentic Engineering via Deterministic Knowledge Graphs and Four-Dimensional Epistemic Governance",
+    "authors": [
+      "Zhengshuai Yang",
+      "Changyun Li"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2611.40640"
+  },
+  {
+    "id": "2611.39561",
+    "title": "PaperAnchor: Trust the Writing Agent, Recompute Its Numbers",
+    "authors": [
+      "Thanh-Huy Nguyen",
+      "Ulas Bagci"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2611.39561"
+  },
+  {
+    "id": "2611.39541",
+    "title": "GateAudit: Exact-Rational Risk-Limiting Audits with Causal Envelopes and Adaptive Re-Anchoring for Executable Agent Evaluation",
+    "authors": [
+      "Silu Panda"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2611.39541"
+  },
+  {
+    "id": "2611.39516",
+    "title": "GameSWE: Evaluating Coding Agents in Live Game Runtimes",
+    "authors": [
+      "Hui Shen",
+      "Zhihan Liu",
+      "Xingzhi Li"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2611.39516"
+  },
+  {
+    "id": "2611.38759",
+    "title": "SWE-Team-Bench: Benchmarking Coding-Agent Teams over Personal Workspaces",
+    "authors": [
+      "Prince Zizhuang Wang",
+      "Aojie Yuan",
+      "Shuli Jiang"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2611.38759"
+  },
+  {
+    "id": "2611.38660",
+    "title": "VEDIT-Bench: A Unified Benchmark for Evaluating Coding Agents on Programmatic Video Editing from Undescribed Instructions",
+    "authors": [
+      "Haoyu Yao",
+      "Chenguo Lin",
+      "Yike Xiang"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2611.38660"
+  },
+  {
+    "id": "2611.37474",
+    "title": "JAMS: Optimizing Training-Free Decision Models with Judge-Gated Agentic Middleware Search",
+    "authors": [
+      "Hu Tu",
+      "Zhen Zhao",
+      "Linjian Meng"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2611.37474"
+  },
+  {
+    "id": "2611.37129",
+    "title": "EngineTailor: Minimal Complete Inference Engines for Agent-Driven Optimization",
+    "authors": [
+      "Haiyan Qin",
+      "Rui Wan",
+      "Jinchen Han"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2611.37129"
+  },
+  {
+    "id": "2611.32958",
+    "title": "Attestation is All You Need: Toward a Zero-Trust Architecture for HPC AI Agents",
+    "authors": [
+      "Jie Li",
+      "Chenxu Niu",
+      "Tongyang Wang"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2611.32958"
+  },
+  {
+    "id": "2611.31082",
+    "title": "ChiProgramBench: Can LLM Agents Rebuild Efficient Circuits from Pin-Level Experiments?",
+    "authors": [
+      "Tianrun Gou",
+      "Qingyao Yang",
+      "Wendong Xu"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2611.31082"
+  },
+  {
+    "id": "2611.30422",
+    "title": "HWRE-Bench: Can LLM Agents Understand Hardware They Did Not Design?",
+    "authors": [
+      "Peilong Zhou",
+      "Cangyuan Li",
+      "Kaiyan Chang"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2611.30422"
+  },
+  {
+    "id": "2611.25360",
+    "title": "AppSci-Bench: Can LLMs Build AI Agents and Make Them Better?",
+    "authors": [
+      "Sanjari Srivastava",
+      "Manpreet Kaur",
+      "Cheng Chang"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2611.25360"
+  },
+  {
+    "id": "2611.14774",
+    "title": "An LLM Is All You Need: Data-Efficient Adaptation to Full-Duplex, Word-Level Spoken Dialogue",
+    "authors": [
+      "Tairan Chen",
+      "Richard Yucheng He",
+      "Yihang Liu"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2611.14774"
+  },
+  {
+    "id": "2611.03523",
+    "title": "DistDebug-Bench: Can LLM Agents Diagnose Bugs in Distributed Systems?",
+    "authors": [
+      "Yuxuan Jiang",
+      "Chenglin Liu",
+      "John Rose"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2611.03523"
+  },
+  {
+    "id": "2611.02540",
+    "title": "PixelBench: Can LLMs Understand and Generate Images Pixel by Pixel?",
+    "authors": [
+      "Haoquan Zhang",
+      "Feiyang Liu",
+      "Juanxi Tian"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2611.02540"
+  },
+  {
+    "id": "2610.33178",
+    "title": "AOS-Bench: Can LLM Agents Manage Dynamic Workloads?",
+    "authors": [
+      "Erle Zhu",
+      "Genrui Zhang",
+      "Keyang Hu"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2610.33178"
+  },
+  {
+    "id": "2610.22312",
+    "title": "Grid-Bench: Can LLMs Predict How Discrete Worlds Change?",
+    "authors": [
+      "Zixiang Xu",
+      "Zirui Song",
+      "Wanrong Zheng"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2610.22312"
+  },
+  {
+    "id": "2610.20099",
+    "title": "EvalBuilder: Can LLMs Build Efficient Benchmarks?",
+    "authors": [
+      "Huaisheng Zhu",
+      "Hangfan Zhang",
+      "Teng Xiao"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2610.20099"
+  },
+  {
+    "id": "2610.19314",
+    "title": "PersEvalBench: Can LLM Evaluators Judge Contextually Appropriate Use of Persona Information?",
+    "authors": [
+      "Xinyi Liu",
+      "Hooshang Nayyeri",
+      "Emine Yilmaz"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2610.19314"
+  },
+  {
+    "id": "2610.12522",
+    "title": "MolP2SBench: Do LLMs Really Reason from Molecular Properties to Structure?",
+    "authors": [
+      "Yuhang Xie",
+      "Zhiyi Shi",
+      "Zeyi Zhang"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2610.12522"
+  },
+  {
+    "id": "2608.21864",
+    "title": "BioMed-Agent-RL: A Meta Learning, All You Need for Biomedical Applications",
+    "authors": [
+      "Md Asaduzzaman Jabin",
+      "Zihao Wu",
+      "Tianming Liu"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2608.21864"
+  },
+  {
+    "id": "2604.21816",
+    "title": "Tool Attention Is All You Need: Dynamic Tool Gating and Lazy Schema Loading for Eliminating the MCP/Tools Tax in Scalable Agentic Workflows",
+    "authors": [
+      "Anuj Sadani",
+      "Deepak Kumar"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2604.21816"
+  },
+  {
+    "id": "2603.12813",
+    "title": "Context is all you need: Towards autonomous model-based process design using agentic AI in flowsheet simulations",
+    "authors": [
+      "Pascal Schäfer",
+      "Lukas J. Krinke",
+      "Martin Wlotzka"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2603.12813"
+  },
+  {
+    "id": "2603.10357",
+    "title": "Utility Function is All You Need: LLM-based Congestion Control",
+    "authors": [
+      "Neta Rozen-Schiff",
+      "Liron Schiff",
+      "Stefan Schmid"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2603.10357"
+  },
+  {
+    "id": "2412.15605",
+    "title": "Don't Do RAG: When Cache-Augmented Generation is All You Need for Knowledge Tasks",
+    "authors": [
+      "Brian J Chan",
+      "Chao-Ting Chen",
+      "Jui-Hung Cheng"
+    ],
+    "year": 2024,
+    "url": "https://arxiv.org/abs/2412.15605"
+  },
+  {
+    "id": "2410.14262",
+    "title": "Good Parenting is all you need -- Multi-agentic LLM Hallucination Mitigation",
+    "authors": [
+      "Ted Kwartler",
+      "Matthew Berman",
+      "Alan Aqrawi"
+    ],
+    "year": 2024,
+    "url": "https://arxiv.org/abs/2410.14262"
+  },
+  {
+    "id": "2401.10910",
+    "title": "Metacognition is all you need? Using Introspection in Generative Agents to Improve Goal-directed Behavior",
+    "authors": [
+      "Jason Toy",
+      "Josh MacAdam",
+      "Phil Tabor"
+    ],
+    "year": 2024,
+    "url": "https://arxiv.org/abs/2401.10910"
+  },
+  {
+    "id": "2612.04274",
+    "title": "What Survives Preregistered Testing in Multi-Agent Handoffs?",
+    "authors": [
+      "Xiaobo Chen",
+      "Genliang Zhu",
+      "Ziyuan Wang"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.04274"
+  },
+  {
+    "id": "2612.02313",
+    "title": "When Does Feedback Help? Evaluating Feedback for Iterative Refinement in Coding Agents",
+    "authors": [
+      "Amin Banayeeanzade",
+      "Mengxuan Hu",
+      "Qingchuan Yang"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.02313"
+  },
+  {
+    "id": "2612.02273",
+    "title": "Does Training-Free Delegation Improve Cost Efficiency in Multi-Agent Software Engineering Systems? An Empirical Study",
+    "authors": [
+      "Mootez Saad",
+      "Mohammad Masudur Rahman",
+      "Tushar Sharma"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.02273"
+  },
+  {
+    "id": "2611.41619",
+    "title": "Model or Scaffold? Decomposing the Ability of AI Coding Agents with Explanatory Item Response Theory",
+    "authors": [
+      "Okan Bulut"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2611.41619"
+  },
+  {
+    "id": "2611.40622",
+    "title": "Information Needs in Code Review: What Can an Agent's Trajectory Answer?",
+    "authors": [
+      "Hannah Estes",
+      "Saba Khanmohammadi",
+      "Amirali Rayegan"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2611.40622"
+  },
+  {
+    "id": "2610.32415",
+    "title": "Can LLM Annotators Match Human Consistency? Benchmarking Human Agreement and Optimizing Multi-Agent with Contrastive Knowledge",
+    "authors": [
+      "Xiaopeng Ke",
+      "Zhixin Wang",
+      "Xuebo Liu"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2610.32415"
+  },
+  {
+    "id": "2610.08775",
+    "title": "Agent in a Bottle: Can LLM Agents Turn Their Capabilities Into Cheap, Scalable Artifacts?",
+    "authors": [
+      "Ankit Sonthalia",
+      "Haritz Puerto",
+      "Alexander Rubinstein"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2610.08775"
+  },
+  {
+    "id": "2605.15184",
+    "title": "Is Grep All You Need? How Agent Harnesses Reshape Agentic Search",
+    "authors": [
+      "Sahil Sen",
+      "Akhil Kasturi",
+      "Elias Lumer"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2605.15184"
+  },
+  {
+    "id": "2602.23368",
+    "title": "Keyword search is all you need: Achieving RAG-Level Performance without vector databases using agentic tool use",
+    "authors": [
+      "Shreyas Subramanian",
+      "Adewale Akinfaderin",
+      "Yanyan Zhang"
+    ],
+    "year": 2025,
+    "url": "https://arxiv.org/abs/2602.23368"
+  },
+  {
+    "id": "2507.00081",
+    "title": "State and Memory is All You Need for Robust and Reliable AI Agents",
+    "authors": [
+      "Matthew Muhoberac",
+      "Atharva Parikh",
+      "Nirvi Vakharia"
+    ],
+    "year": 2025,
+    "url": "https://arxiv.org/abs/2507.00081"
+  },
+  {
+    "id": "2503.23989",
+    "title": "Rubric Is All You Need: Enhancing LLM-based Code Evaluation With Question-Specific Rubrics",
+    "authors": [
+      "Aditya Pathak",
+      "Rachit Gandhi",
+      "Vaibhav Uttam"
+    ],
+    "year": 2025,
+    "url": "https://arxiv.org/abs/2503.23989"
+  },
+  {
+    "id": "2503.11237",
+    "title": "Collaboration is all you need: LLM Assisted Safe Code Translation",
+    "authors": [
+      "Rabimba Karanjai",
+      "Sam Blackshear",
+      "Lei Xu"
+    ],
+    "year": 2025,
+    "url": "https://arxiv.org/abs/2503.11237"
+  },
+  {
+    "id": "2503.04874",
+    "title": "Memory Is All You Need: Testing How Model Memory Affects LLM Performance in Annotation Tasks",
+    "authors": [
+      "Joan C. Timoneda",
+      "Sebastián Vallejo Vera"
+    ],
+    "year": 2025,
+    "url": "https://arxiv.org/abs/2503.04874"
+  },
+  {
+    "id": "2502.08896",
+    "title": "Communication is All You Need: Persuasion Dataset Construction via Multi-LLM Communication",
+    "authors": [
+      "Weicheng Ma",
+      "Hefan Zhang",
+      "Ivory Yang"
+    ],
+    "year": 2025,
+    "url": "https://arxiv.org/abs/2502.08896"
+  },
+  {
+    "id": "2612.04338",
+    "title": "SpatialDarwin: Harness Evolution for Spatial Reasoning",
+    "authors": [
+      "Shwetha Ram",
+      "Fabian Caba Heilbron",
+      "Pankaj Nathani"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.04338"
+  },
+  {
+    "id": "2612.04294",
+    "title": "Cadence: Regulating the Speculation Externality in LLM Serving",
+    "authors": [
+      "Swapnil Gandhi",
+      "Christos Kozyrakis"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.04294"
+  },
+  {
+    "id": "2612.04288",
+    "title": "PENNe: Enabling Quantum-Mechanical Accuracy at Biomolecular Scale",
+    "authors": [
+      "Sebastian Dick",
+      "Peter Skopp",
+      "Alexander G. Donchev"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.04288"
+  },
+  {
+    "id": "2612.04220",
+    "title": "StratEdit: Curing Overthinking via 0.3% Weight Edits Without RL",
+    "authors": [
+      "Qihong Lin",
+      "Xinyu Xie",
+      "Huabing Yan"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.04220"
+  },
+  {
+    "id": "2612.04162",
+    "title": "DexScale: A Disaggregated, Live-Editable Framework for Continual Robot Learning at Scale",
+    "authors": [
+      "Sam Mady",
+      "Mohak Bhardwaj",
+      "Asif Rana"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.04162"
+  },
+  {
+    "id": "2612.04124",
+    "title": "AutoRankCS: Automatic Ranking of Clustering Systems through LLM Judges",
+    "authors": [
+      "Monica Leone",
+      "Alberto Gasparin",
+      "Sebastian Steindl"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.04124"
+  },
+  {
+    "id": "2612.04074",
+    "title": "MergePipe: A Budget-Aware Data Management System for Scalable LLM Merging",
+    "authors": [
+      "Yuanyi Wang",
+      "Guanghao Zhu",
+      "Yanggan Gu"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.04074"
+  },
+  {
+    "id": "2612.04027",
+    "title": "Optio-Audio-Jev: An Open, Truly Unified Interface for Audio Decisions",
+    "authors": [
+      "Sergio Burdisso",
+      "Hasindri Watawana",
+      "Diego A. Moreno-Galván"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.04027"
+  },
+  {
+    "id": "2612.04019",
+    "title": "ImpliCue: A Benchmark for Implicit Personal Attribute Inference from Conversational Cues",
+    "authors": [
+      "Chaerin Lee",
+      "Sohee Park",
+      "Minseo Park"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.04019"
+  },
+  {
+    "id": "2612.03945",
+    "title": "CALICO: Why Planning Agents Become Overconfident When Composing Heterogeneous World Models",
+    "authors": [
+      "Hengjie Xie",
+      "Qiang Chen",
+      "Hui Liu"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.03945"
+  },
+  {
+    "id": "2612.03842",
+    "title": "SYNAPSE: a browser-based platform for designing and running cognitive experiments in indoor-environment research",
+    "authors": [
+      "Puneet Tomar"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.03842"
+  },
+  {
+    "id": "2612.03826",
+    "title": "ICCF: Learning In Context Consistent Features via Discriminative Objective",
+    "authors": [
+      "Bartosz Świrta",
+      "Mikołaj Zieliński",
+      "Grzegorz Wilczyński"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.03826"
+  },
+  {
+    "id": "2612.03803",
+    "title": "STEM: Active Abductive Reasoning for Long-Horizon Sparse State Evolution via Spatio-Temporal Episodic Memory",
+    "authors": [
+      "Han Wu",
+      "Hongyu Chen",
+      "Hongyan Zhang"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.03803"
+  },
+  {
+    "id": "2612.03796",
+    "title": "SuriTrain: A Platform to Train Network Intrusion Detection Rule Engineers",
+    "authors": [
+      "Koen T. W. Teuwen",
+      "Tom Mulders",
+      "Emmanuele Zambon"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.03796"
+  },
+  {
+    "id": "2612.03795",
+    "title": "MotionCast: Motion Forecasting for Dynamic Memory in Real-Time World Models",
+    "authors": [
+      "Zhiyuan Zhang",
+      "Wangguandong Zheng",
+      "Yansong Qu"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.03795"
+  },
+  {
+    "id": "2612.03740",
+    "title": "DUNE: Keeping Derived Memories Consistent with Changing Facts",
+    "authors": [
+      "Kexin Ma",
+      "Meng Zhang",
+      "Shenglin Chen"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.03740"
+  },
+  {
+    "id": "2612.03694",
+    "title": "AcouSplat: Feed-Forward Acoustic Gaussian Fields for Novel-View Binaural Synthesis",
+    "authors": [
+      "Hakan Çapuk",
+      "Andrew Bond",
+      "Oğuz Kağan Hitit"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.03694"
+  },
+  {
+    "id": "2612.03679",
+    "title": "LEAN: Lightweight Evidence Extraction for Advanced Context Compression through Goal-aligned Training",
+    "authors": [
+      "Seungyoon Lee",
+      "Seongtae Hong",
+      "Sungbin Han"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.03679"
+  },
+  {
+    "id": "2612.03541",
+    "title": "Schema-Mem: Structured and Evolving Memory for Long-term Conversational Knowledge",
+    "authors": [
+      "Jiajun Zhu",
+      "Kai Zhang",
+      "Meikai Bao"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.03541"
+  },
+  {
+    "id": "2612.03511",
+    "title": "Mixtillation: Few-Step Pixel Generation from Many Teachers in Any Space",
+    "authors": [
+      "Aditya Anantaraman",
+      "Nizar Benbouchta",
+      "Yuanzhi Zhu"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.03511"
+  },
+  {
+    "id": "2612.03472",
+    "title": "World-as-Prompt: Rewriting Robot Observations for Robust Policy Execution",
+    "authors": [
+      "Jianjie Fang",
+      "Ziyou Wang",
+      "Yichun Zheng"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.03472"
+  },
+  {
+    "id": "2612.03418",
+    "title": "LoopD: Diffusion Drafting for Looped Language Models",
+    "authors": [
+      "Wanqi Yang",
+      "Shiwei Liu"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.03418"
+  },
+  {
+    "id": "2612.03366",
+    "title": "RACE: Rule-evolving Agentic Context Engineering",
+    "authors": [
+      "Zihao Chen",
+      "Xiangyue Zhao",
+      "Peilin Zhao"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.03366"
+  },
+  {
+    "id": "2612.03359",
+    "title": "RLEF: Reinforcement Learning from Ecosystem Feedback for LLM-Powered Industrial Retrieval",
+    "authors": [
+      "Ziwei Guan",
+      "Shivani Modi",
+      "Buyun Zhang"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.03359"
+  },
+  {
+    "id": "2612.03330",
+    "title": "CareHarness: A Biopsychosocial Clinical Reasoning Harness for Longitudinal Healthcare Agents",
+    "authors": [
+      "Rui Sheng",
+      "Yangliduo Lai",
+      "Yanjie Zhang"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.03330"
+  },
+  {
+    "id": "2612.03276",
+    "title": "EmbodiEvo: Continual Experience Evolution for Self-Improving Embodied Agents",
+    "authors": [
+      "Zhifeng Gu",
+      "Ying Chen",
+      "Zhe Hu"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.03276"
+  },
+  {
+    "id": "2612.03266",
+    "title": "DoctorGym: Beyond Complete-Chart Shortcuts---Benchmarking Clinical Agents from Autonomous Diagnostic Inquiry to Verified Order Execution",
+    "authors": [
+      "Ziqian Wang",
+      "Jinli Suo"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.03266"
+  },
+  {
+    "id": "2612.03227",
+    "title": "VALIGN: A Corpus-to-Behavior Framework for Predicting Multilingual LLM Value Responses",
+    "authors": [
+      "Ming Zhang",
+      "Changhao Jiang",
+      "Yifei Cao"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.03227"
+  },
+  {
+    "id": "2612.03206",
+    "title": "DoG: Sniffing Out Overconfidence in LLM Agents via Post-hoc Trajectory Restructuring",
+    "authors": [
+      "Hyunjun Jeon",
+      "Dongha Lim",
+      "Kunwoong Kim"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.03206"
+  },
+  {
+    "id": "2612.03165",
+    "title": "DexUnison: A Benchmark and Automated Data Engine for Dexterous Manipulation",
+    "authors": [
+      "Zhongjin Luo",
+      "Haiyang Sun",
+      "Naiyu Fang"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.03165"
+  },
+  {
+    "id": "2612.03156",
+    "title": "EventBridgeVLM: Always-On Events, On-Demand RGB for Efficient Video-Language Understanding",
+    "authors": [
+      "Hongbo Lan",
+      "Junbo Li",
+      "Jiaying Du"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.03156"
+  },
+  {
+    "id": "2612.03120",
+    "title": "PrimAsm: A Benchmark and Learning Framework for Primitive Geometric Constraint Prediction in CAD Assembly",
+    "authors": [
+      "Zhen Xia",
+      "Shuai Zhao",
+      "Chenyang Du"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.03120"
+  },
+  {
+    "id": "2612.03043",
+    "title": "Axolotl: Generation of Area Forecast Discussions From AI Weather Models",
+    "authors": [
+      "Aristeidis Panos",
+      "John Bronskill",
+      "Rupert Menneer"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.03043"
+  },
+  {
+    "id": "2612.03028",
+    "title": "AMSAgent: An End-to-End Framework for Blood-Culture Review and Antimicrobial Stewardship",
+    "authors": [
+      "Minghan Wang",
+      "Ye Bai",
+      "Kirsty Sim"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.03028"
+  },
+  {
+    "id": "2612.02990",
+    "title": "DLA: Decomposed Latent Attention for Looped Language Models",
+    "authors": [
+      "Zhenhe Wu",
+      "Weihua He",
+      "Xinlai Kang"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.02990"
+  },
+  {
+    "id": "2612.02927",
+    "title": "CUAnything: Turning Programmatic Workflows into Computer-Use Environments",
+    "authors": [
+      "Yuchen Wang",
+      "Xiaoying Xing",
+      "Tianyu Liu"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.02927"
+  },
+  {
+    "id": "2612.02832",
+    "title": "LIM-Fuse: Automatic Lexical Hate Speech Detection through Anchor Identification and Multi-Source Fusion",
+    "authors": [
+      "Breno M. M. U. Cavalcanti",
+      "Camila B. Vieira",
+      "George D. C. Cavalcanti"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.02832"
+  },
+  {
+    "id": "2612.02770",
+    "title": "EvidenceTree: An Auditable Confirmation Harness for Adaptive Scientific Agents",
+    "authors": [
+      "Pierre-Luc Bacon",
+      "Vincent Taboga",
+      "Jean-Maxime Larouche"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.02770"
+  },
+  {
+    "id": "2612.02761",
+    "title": "CUMath: A Benchmark for Evaluating LLM Step-by-Step Reasoning in Undergraduate Mathematics",
+    "authors": [
+      "Quyen Tran",
+      "Hieu Tran",
+      "Sutthirut Charoenphon"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.02761"
+  },
+  {
+    "id": "2612.02741",
+    "title": "CogArch: An Empirical Study of Human-Inspired Components in a Self-Improving Language Model Team",
+    "authors": [
+      "Arnav Gupta"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.02741"
+  },
+  {
+    "id": "2612.02690",
+    "title": "MultiChartNet: Task-Aware Data Generation for Multi-Panel Chart Understanding",
+    "authors": [
+      "Pengyuan Li",
+      "Alexander Skula",
+      "Isaac Sanchez"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.02690"
+  },
+  {
+    "id": "2612.02673",
+    "title": "DualBO: Diversity-Aware Candidate Generation and Semantics-Behavior Coupled Bayesian Optimization for Prompt Search",
+    "authors": [
+      "Ruotian Wu",
+      "Ahmad Rashid",
+      "Syed Shariyar Murtaza"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.02673"
+  },
+  {
+    "id": "2612.02631",
+    "title": "VISTA-CAD: Vision-Informed Structured Text-to-Parametric CAD with Deterministic Verification",
+    "authors": [
+      "Mohammed Musthafa Rafi",
+      "Aditya Balu",
+      "Adarsh Krishnamurthy"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.02631"
+  },
+  {
+    "id": "2612.02431",
+    "title": "EvalOpt: Evolving Evaluators for Open-Ended Tasks with Human Feedback",
+    "authors": [
+      "Muzhao Tian",
+      "Anzhe Cheng",
+      "Zezi Zeng"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.02431"
+  },
+  {
+    "id": "2612.02419",
+    "title": "TextPredOpt: A Testbed for LLM Predict-then-Optimize with Textual Information",
+    "authors": [
+      "Tinghan Ye",
+      "Pascal Van Hentenryck"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.02419"
+  },
+  {
+    "id": "2612.02335",
+    "title": "HomePeace: A Family-Conflict AI Helper Built on a 4B Model Trained with RL",
+    "authors": [
+      "Etienne Manderscheid"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.02335"
+  },
+  {
+    "id": "2612.02318",
+    "title": "AETHON: Deterministic Pre-Inference Defense for LLM Prompt Injection",
+    "authors": [
+      "Leonardo Bruscagini de Lima",
+      "Jorge Valverde-Rebaza",
+      "Alexandre de Barros Barreto"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.02318"
+  },
+  {
+    "id": "2612.02306",
+    "title": "FairSummEval: Unified Evaluator for Fairness in Abstractive Multi-document Summarization",
+    "authors": [
+      "Olubusayo Olabisi",
+      "Yufei Tao",
+      "Ameeta Agrawal"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.02306"
+  },
+  {
+    "id": "2612.02276",
+    "title": "BlockDTW: Efficient, Parallel and Differentiable Time-Series Alignment for Neural Learning Systems",
+    "authors": [
+      "Alberto Zancanaro",
+      "Leonardo Badia",
+      "Giulia Cisotto"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.02276"
+  },
+  {
+    "id": "2612.02199",
+    "title": "STORK: STeps Or Reduced-precision Kernels?",
+    "authors": [
+      "Arnab Sanyal",
+      "Sandeep P. Chinchali"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.02199"
+  },
+  {
+    "id": "2612.02167",
+    "title": "Duet-PRM: Factorizing Plan Reliability and Step Correctness in Process Reward Models",
+    "authors": [
+      "Zhimin Lin",
+      "Morunliu Yang",
+      "Chen Zhong"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.02167"
+  },
+  {
+    "id": "2612.02106",
+    "title": "SCORE: Turning Quantization Perturbations into Multimodal Alignment Gains through Dynamic Routing",
+    "authors": [
+      "Guoqiang Yang",
+      "Yuedong Tan"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.02106"
+  },
+  {
+    "id": "2612.01987",
+    "title": "Heracles: An AI-Enabled Hybrid Cyber Range for OT Security",
+    "authors": [
+      "Francesco Altiero",
+      "Domenico Cotroneo"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.01987"
+  },
+  {
+    "id": "2612.01976",
+    "title": "D-ACR: Dialogue-Aware Context Retrieval for Long-Term Conversational Memory",
+    "authors": [
+      "Nayoung Choi",
+      "Jonathan Zhang",
+      "Jinho D. Choi"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.01976"
+  },
+  {
+    "id": "2612.01864",
+    "title": "PerturbAlign: Adaptive Multi-Reference Learning for Cell Perturbation Response Prediction with LLMs",
+    "authors": [
+      "Jie Deng",
+      "Dan Liu",
+      "Libo Zhang"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.01864"
+  },
+  {
+    "id": "2612.01856",
+    "title": "DEBISS-eval: Expert-Annotated Assessment of Brazilian Portuguese Debate Data for LLM Evaluation",
+    "authors": [
+      "Klaywert Souza",
+      "Cláudio Campelo"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.01856"
+  },
+  {
+    "id": "2612.01852",
+    "title": "MQTO: A Connector Ontology for Cross-Domain Manufacturing Quality Troubleshooting",
+    "authors": [
+      "Stefan Bischof",
+      "Florian Rötzer",
+      "Erwin Filtz"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.01852"
+  },
+  {
+    "id": "2612.01795",
+    "title": "Poetics: A Unified Training Framework for Generative Patient Models",
+    "authors": [
+      "Youcheng Li",
+      "Xiaoyan Liu",
+      "Zican Hu"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.01795"
+  },
+  {
+    "id": "2612.01768",
+    "title": "DART: Diffusion and AutoRegressive Modeling for Trace Reconstruction in DNA Data Storage",
+    "authors": [
+      "Puru Sharma",
+      "Care Greene Lee",
+      "Zhenhao Gu"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.01768"
+  },
+  {
+    "id": "2612.01698",
+    "title": "CP-MOPD: Consensus Policy-Guided Multimodal Multi-Expert On-Policy Distillation",
+    "authors": [
+      "Qinxuan Wang",
+      "Shuo Tang",
+      "Zheyu Zhang"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.01698"
+  },
+  {
+    "id": "2612.01618",
+    "title": "WeGen2: Native Pixel-Space Modeling for Unified Multimodal Creation",
+    "authors": [
+      "Shaobin Zhuang",
+      "Zhipeng Huang",
+      "Canmiao Fu"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.01618"
+  },
+  {
+    "id": "2612.01552",
+    "title": "SF-DST: Adapting Vision-Language Models for Anomaly Detection via Asymmetric Modulation and A-LoRA",
+    "authors": [
+      "Zhipeng Wang",
+      "Xiaofei Li",
+      "Dong Zhao"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.01552"
+  },
+  {
+    "id": "2612.01540",
+    "title": "MEDSWE-BENCH: A Benchmark for Biomedical Software Engineering Agents",
+    "authors": [
+      "Zhaoyang Zhu",
+      "Sicong Li",
+      "Zihan Liao"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.01540"
+  },
+  {
+    "id": "2612.01508",
+    "title": "SemanticStress: A Dose-Controlled Benchmark for Visual-Semantic Grounding",
+    "authors": [
+      "Haoran Zhao",
+      "Biao Xiang",
+      "Sehyuk Park"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.01508"
+  },
+  {
+    "id": "2612.01482",
+    "title": "SpecBridge: Learning Natural-Language Formalization Plans for the Formal Specification Synthesis Task",
+    "authors": [
+      "Wenjie Zhang",
+      "Yun Lin",
+      "Zining He"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.01482"
+  },
+  {
+    "id": "2612.01144",
+    "title": "FastCWM: Streaming Code World Models That Learn from Their Own Renders",
+    "authors": [
+      "Hao Wu",
+      "Fan Zhang",
+      "Yuqi Li"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.01144"
+  },
+  {
+    "id": "2612.01019",
+    "title": "FineCR: A Fine-Grained Benchmark for Evaluating LLMs on Raising Code Review and its Resolution",
+    "authors": [
+      "Taufiqul Islam Khan",
+      "Shaowei Wang",
+      "Haoxiang Zhang"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.01019"
+  },
+  {
+    "id": "2612.00862",
+    "title": "LegoReview: Scaling Code Review Data with Verification from Pull Request Histories",
+    "authors": [
+      "Ruoyu Wang",
+      "Jierun Chen",
+      "Yuxin Jiang"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.00862"
+  },
+  {
+    "id": "2611.40586",
+    "title": "SelfQuant: How Language Models Quantize Themselves Under a Fixed Memory Budget",
+    "authors": [
+      "Linghua Zhang",
+      "Yunhe Li"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2611.40586"
+  },
+  {
+    "id": "2611.40508",
+    "title": "Code2Figure: Generating Implementation-Faithful and Controllable Method Figures from Research Code",
+    "authors": [
+      "Takuro Kawada",
+      "Ryugo Morita",
+      "Ryotaro Shimizu"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2611.40508"
+  },
+  {
+    "id": "2611.40353",
+    "title": "SheetCraft: Fine-Tuning Code Agents for Execution-Guided Spreadsheet Reasoning and Construction",
+    "authors": [
+      "Zuowei Zhang",
+      "Xiaotian Li",
+      "Siyuan Li"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2611.40353"
+  },
+  {
+    "id": "2611.40186",
+    "title": "DUPLEX: A Dual-Plane Architecture for Monitored and Staged Repo-Level Code Repair",
+    "authors": [
+      "Yinuo Deng",
+      "Kaiyu Deng",
+      "Hanchen Wang"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2611.40186"
+  },
+  {
+    "id": "2611.39870",
+    "title": "MobileLLM-R2: Advancing On-Device Language Models from Reasoning to Agents",
+    "authors": [
+      "Changsheng Zhao",
+      "Ernie Chang",
+      "Zechun Liu"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2611.39870"
+  },
+  {
+    "id": "2611.39717",
+    "title": "CSBench: Evaluating Project-Level System Construction in Computer Science",
+    "authors": [
+      "Hongli Yu",
+      "Huang-ang Gao",
+      "Botian Wang"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2611.39717"
+  },
+  {
+    "id": "2611.39217",
+    "title": "Omokage: Understanding How Agents Develop and Optimize HPC Kernels on GPUs",
+    "authors": [
+      "Lingqi Zhang",
+      "Jens Domke",
+      "Chen Zhuang"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2611.39217"
+  },
+  {
+    "id": "2611.38637",
+    "title": "OriGent: Post-Training Hardware Engineering Agents through Scalable Environment Synthesis",
+    "authors": [
+      "Fan Cui",
+      "Kexing Zhou",
+      "Youwei Zhuo"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2611.38637"
+  },
+  {
+    "id": "2611.37395",
+    "title": "AutoSpec: Towards Verifiable Software Development via Automated Theorem Proving",
+    "authors": [
+      "Guchan Li",
+      "Hongning Wang"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2611.37395"
+  },
+  {
+    "id": "2611.36831",
+    "title": "A2Optimizer: Accelerating Time-to-Efficiency of LLM Serving with Agents",
+    "authors": [
+      "Taekwon Lee",
+      "Kyoungho Jeun",
+      "Hyeseong Kim"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2611.36831"
+  },
+  {
+    "id": "2611.36378",
+    "title": "PlayCompass: Recursive Self-Improvement for Game Generation with Visually Grounded Evolving Rubrics",
+    "authors": [
+      "Fuxiang Zhai",
+      "Sixiang Chen",
+      "Tengjun Huang"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2611.36378"
+  },
+  {
+    "id": "2611.10329",
+    "title": "SIRIS: Can LLMs Tell When Simulation Errors Matter in AI-Driven Systems Research",
+    "authors": [
+      "Jinwoo Hwang",
+      "Sukmin Cho",
+      "Tao Zhang"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2611.10329"
+  },
+  {
+    "id": "2610.28092",
+    "title": "BAIT: Can LLMs Find What Biases a Reader? A Benchmark for Cognitive Bias Triggers in News",
+    "authors": [
+      "Yousra Fettach",
+      "Tijl De Bie"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2610.28092"
+  },
+  {
+    "id": "2608.07994",
+    "title": "VDGR-RAG: Vectors, Directories, Graphs, and Reflection Are All You Need for Unified Reasoning over Hierarchical Enterprise Knowledge",
+    "authors": [
+      "Wenqi Chen",
+      "Haofei Yang",
+      "Rui Yang"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2608.07994"
+  },
+  {
+    "id": "2601.18467",
+    "title": "OffSeeker: Online Reinforcement Learning Is Not All You Need for Deep Research Agents",
+    "authors": [
+      "Yuhang Zhou",
+      "Kai Zheng",
+      "Qiguang Chen"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2601.18467"
+  },
+  {
+    "id": "2409.07772",
+    "title": "Alignment with Preference Optimization Is All You Need for LLM Safety",
+    "authors": [
+      "Reda Alami",
+      "Ali Khalifa Almansoori",
+      "Ahmed Alzubaidi"
+    ],
+    "year": 2024,
+    "url": "https://arxiv.org/abs/2409.07772"
+  },
+  {
+    "id": "2406.18064",
+    "title": "Evaluating Quality of Answers for Retrieval-Augmented Generation: A Strong LLM Is All You Need",
+    "authors": [
+      "Yang Wang",
+      "Alberto Garcia Hernandez",
+      "Roman Kyslyi"
+    ],
+    "year": 2024,
+    "url": "https://arxiv.org/abs/2406.18064"
+  },
+  {
+    "id": "2402.05120",
+    "title": "More Agents Is All You Need",
+    "authors": [
+      "Junyou Li",
+      "Qin Zhang",
+      "Yangbin Yu"
+    ],
+    "year": 2024,
+    "url": "https://arxiv.org/abs/2402.05120"
+  },
+  {
+    "id": "2308.09440",
+    "title": "Scope is all you need: Transforming LLMs for HPC Code",
+    "authors": [
+      "Tal Kadosh",
+      "Niranjan Hasabnis",
+      "Vy A. Vo"
+    ],
+    "year": 2023,
+    "url": "https://arxiv.org/abs/2308.09440"
+  },
+  {
+    "id": "2612.04309",
+    "title": "Multi Surface Attack: An Agent Is Only as Safe as Its Weakest Surface",
+    "authors": [
+      "Md Touhidul Islam",
+      "Khan Thamid Hasan",
+      "Md Shah Imran Shovon"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.04309"
+  },
+  {
+    "id": "2612.04234",
+    "title": "Locally Correct, Globally Wrong: The Defects Humans Had to Catch in an Agent-Built System",
+    "authors": [
+      "Ding Lin Lee",
+      "Jiaxin Dai",
+      "Ivonne Wijaya"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.04234"
+  },
+  {
+    "id": "2612.04217",
+    "title": "Shell or Screen? Benchmarking Personal Assistant Agents on a Computer in Use",
+    "authors": [
+      "Kangjia Zhao",
+      "Chenglong Li",
+      "Xingwei Qu"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.04217"
+  },
+  {
+    "id": "2612.04118",
+    "title": "Trace Comparison for Actionable Diagnostics and Improvement of Agentic Systems",
+    "authors": [
+      "Sergey Zeltyn",
+      "Iftach Shoham",
+      "Dany Moshkovich"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.04118"
+  },
+  {
+    "id": "2612.04095",
+    "title": "AgenticRei:A Holistic Security Framework for Agentic AI Systems",
+    "authors": [
+      "Shara Bhuiyan",
+      "Dhruv Padam Kumar",
+      "Lalana Kagal"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.04095"
+  },
+  {
+    "id": "2612.03971",
+    "title": "Toward Information-Aware and Verifiable Agentic Systems for Software Engineering",
+    "authors": [
+      "Spyridon Alvanakis Apostolou",
+      "Helena Holmström Olsson",
+      "Jan Bosch"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.03971"
+  },
+  {
+    "id": "2612.03968",
+    "title": "Agentic program search for primordial black hole models in single-field inflation",
+    "authors": [
+      "Ze-Yu Peng",
+      "Qing-Yu Lan",
+      "Zhan-He Wang"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.03968"
+  },
+  {
+    "id": "2612.03912",
+    "title": "When Does Preference Optimization Transfer to Reasoning? A Preference-Signal Ablation on Llama-3.2-3B-Instruct",
+    "authors": [
+      "Abbas Sani"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.03912"
+  },
+  {
+    "id": "2612.03884",
+    "title": "Learning over Imagined Observations for N-Agent Ad Hoc Teamwork",
+    "authors": [
+      "Felipe Procaci Kestelman",
+      "Mateus Levi Simões Fernandes",
+      "Alberto Sardinha"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.03884"
+  },
+  {
+    "id": "2612.03758",
+    "title": "What Survives the Noise? Latent Diagnostics and Target-Aware Noising",
+    "authors": [
+      "David Chikovani",
+      "Kirill Malakhov",
+      "Ilya Vasiliev"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.03758"
+  },
+  {
+    "id": "2612.03696",
+    "title": "Who's Asking? A Role-Conditioned Benchmark for Operational Reasoning in Enterprise Agents",
+    "authors": [
+      "Trishala Jayesh Ahalpara",
+      "Jesica Bauer"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.03696"
+  },
+  {
+    "id": "2612.03627",
+    "title": "Making Scientific Decisions Explicit in Agent-Driven Bioinformatics",
+    "authors": [
+      "Zhenyu He",
+      "Xihao Piao",
+      "Lingwei Zhu"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.03627"
+  },
+  {
+    "id": "2612.03586",
+    "title": "Right Intent, Malicious Action: Intent-Bound Authorization for Model Context Protocol Tool Calls",
+    "authors": [
+      "Ridwan Amure",
+      "Precious Sanni"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.03586"
+  },
+  {
+    "id": "2612.03493",
+    "title": "Agent Control as Code: A Declarative Specification for Cross-Plane Agent Governance",
+    "authors": [
+      "Jun He",
+      "Deying Yu"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.03493"
+  },
+  {
+    "id": "2612.03471",
+    "title": "Simulate, Render, Measure: A Video Generation Agent That Measures Its Own Physics",
+    "authors": [
+      "Xin Li",
+      "Yuchen Xie",
+      "Hao Jiang"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.03471"
+  },
+  {
+    "id": "2612.03240",
+    "title": "Policy Forcing: Learning KV Cache Masking Policy for AR Video Generation",
+    "authors": [
+      "Jaa-Yeon Lee",
+      "Jong Chul Ye"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.03240"
+  },
+  {
+    "id": "2612.03203",
+    "title": "On Tool Use and Selection Under Ambiguity",
+    "authors": [
+      "Charles Lovering",
+      "Adam Wiemerslage",
+      "Etha Tianze Hua"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.03203"
+  },
+  {
+    "id": "2612.03187",
+    "title": "Federated LLM Personalization: from Fine-Tuning to Non-Parametric Agent Adaptation",
+    "authors": [
+      "Pengpeng Qiao",
+      "Hao Du",
+      "Bo Yan"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.03187"
+  },
+  {
+    "id": "2612.03069",
+    "title": "From Self-Correction to Self-Evolution: Agentic Test-Time Learning for Mathematical Reasoning",
+    "authors": [
+      "Rui Zou",
+      "Yutao Zhu",
+      "Mengqi Wei"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.03069"
+  },
+  {
+    "id": "2612.03065",
+    "title": "AscendInfraBench: Benchmarking Coding Agents for Full-Lifecycle LLM Infrastructure Engineering on Ascend NPUs",
+    "authors": [
+      "Zechao Chen",
+      "Sijie Wang",
+      "Zheng Bian"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.03065"
+  },
+  {
+    "id": "2612.02941",
+    "title": "Scaling Gain Estimator: Learning to Allocate Test-Time Compute Dynamically for Vision-Language-Action Models",
+    "authors": [
+      "Yangchenchen Jin",
+      "Yuning Han",
+      "Yudong Liu"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.02941"
+  },
+  {
+    "id": "2612.02930",
+    "title": "What Does the Success Rate Hide? Auditing Open-Weight Code-as-Policy Benchmarks for Deployment",
+    "authors": [
+      "Sajjad Pakdamansavoji"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.02930"
+  },
+  {
+    "id": "2612.02851",
+    "title": "LLM-Compiled Wiki versus RAG for Classroom Question Answering",
+    "authors": [
+      "Brian Wright"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.02851"
+  },
+  {
+    "id": "2612.02844",
+    "title": "Guardrailing in Context: How Agentic Behavior with Policy Design Protects Users in Context",
+    "authors": [
+      "Roya Pakzad",
+      "Daniel Nissani",
+      "Lauren Mushro"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.02844"
+  },
+  {
+    "id": "2612.02818",
+    "title": "Too Many Digits? A Test of False Precision in Language-Model Calculations",
+    "authors": [
+      "Abdullah Al Mamun",
+      "Justin Zhan"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.02818"
+  },
+  {
+    "id": "2612.02506",
+    "title": "MergeReady-Bench: Evaluating and Improving Coding Agents Beyond Test Passing",
+    "authors": [
+      "Priyatham Kattakinda",
+      "Wenxiao Wang",
+      "Soheil Feizi"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.02506"
+  },
+  {
+    "id": "2612.02409",
+    "title": "The 48 Laws of LLM Power: Benchmarking and Mitigating Machiavellian Agent Advice",
+    "authors": [
+      "Maciej Besta",
+      "Robert Gerstenberger",
+      "Iris Zoder"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.02409"
+  }
+]
